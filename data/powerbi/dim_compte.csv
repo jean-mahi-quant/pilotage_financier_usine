@@ -1,0 +1,7 @@
+﻿compte_id,compte_code,compte_libelle,nature
+1,MAT,Matières premières,Variable
+2,MO,Main d'oeuvre,Semi-variable
+3,ENE,Énergie,Variable
+4,MNT,Maintenance,Fixe
+5,SST,Sous-traitance,Variable
+6,FGX,Frais généraux,Fixe

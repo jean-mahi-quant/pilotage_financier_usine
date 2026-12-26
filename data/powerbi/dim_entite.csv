@@ -1,0 +1,7 @@
+﻿entite_id,entite_cle,entite_nom,type_centre
+1,USINAGE,Usinage,Production
+2,ASSEMBLAGE,Assemblage,Production
+3,LOGISTIQUE,Logistique,Support industriel
+4,QUALITE,Qualité,Support industriel
+5,MAINTENANCE,Maintenance,Support industriel
+6,SUPPORT,Support,Fonctions support
