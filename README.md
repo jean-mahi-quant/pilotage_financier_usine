@@ -35,14 +35,6 @@ CSV bruts  ->  tables brutes (TEXT)  ->  nettoyage (SQL)  ->  modèle en étoile
 
 Les règles de gestion sont détaillées dans [`docs/regles_de_gestion.md`](docs/regles_de_gestion.md).
 
-## Lancer le projet
-
-```bash
-python build.py        # Windows : py build.py
-```
-
-Aucune installation : bibliothèque standard Python uniquement. Le script génère les données si besoin, construit la base SQLite (`build/pilotage.db`) et écrit les CSV dans `data/powerbi/`.
-
 ## Contrôles qualité (sortie réelle)
 
 | Contrôle | Valeur |
