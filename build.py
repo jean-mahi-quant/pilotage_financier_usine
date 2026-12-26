@@ -1,7 +1,4 @@
 """Construit la base SQL et exporte les tables du modèle en étoile pour Power BI.
-
-Usage :  python build.py            (Windows : py build.py)
-Aucune dépendance : bibliothèque standard Python uniquement.
 """
 import csv
 import sqlite3
